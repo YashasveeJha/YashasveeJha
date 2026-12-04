@@ -81,18 +81,6 @@ A side-by-side Flask application showing vulnerable vs. secure implementations o
 
 ---
 
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YashasveeJha&show_icons=true&theme=dark&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YashasveeJha&layout=compact&theme=dark&hide_border=true" />
-</p>
-
----
-
 ## 🌱 Open Source Journey
 
 I believe open source is the most honest way to grow as a developer —
